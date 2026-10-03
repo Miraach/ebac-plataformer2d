@@ -1,16 +1,24 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.UIElements;
+using DG.Tweening;
+using System.Collections;
 
 public class Player : MonoBehaviour {
 
     public Rigidbody2D myRigidbody;
-    public Vector2 friction = new Vector2(.1f,0);
 
+    [Header("Speed setup")]
+    public Vector2 friction = new Vector2(.1f,0);
     public float speed = 5f;
     public float speedRun;
-
     public float forceJump = 10f;
+
+    [Header("Animation setup")]
+    public float jumpScaleY = 1.5f;
+    public float jumpScaleX = 0.7f;
+    public float animationDuration = .3f;
+    public Ease ease = Ease.OutBack;
 
     private float _currentSpeed;
 
@@ -21,7 +29,7 @@ public class Player : MonoBehaviour {
       
     }
 
-      private void HandleMoviment() {
+    private void HandleMoviment() {
 
        if (Keyboard.current != null && Keyboard.current.leftCtrlKey.isPressed) {
            _currentSpeed = speedRun;
@@ -55,7 +63,18 @@ public class Player : MonoBehaviour {
 
         if (Keyboard.current.spaceKey.wasPressedThisFrame) {
             myRigidbody.linearVelocity = new Vector2(myRigidbody.linearVelocity.x, forceJump);
+            myRigidbody.transform.localScale = Vector2.one;
+
+            DOTween.Kill(myRigidbody.transform);
+
+            HandleScaleJump();
         }
     }
+
+    private void HandleScaleJump() {
+        myRigidbody.transform.DOScaleY(jumpScaleY, animationDuration).SetLoops(2, LoopType.Yoyo).SetEase(ease);
+        myRigidbody.transform.DOScaleX(jumpScaleX, animationDuration).SetLoops(2, LoopType.Yoyo).SetEase(ease);
+    }
+
 
 }
