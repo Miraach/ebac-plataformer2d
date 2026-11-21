@@ -2700,7 +2700,7 @@ ScriptedImporter:
     spriteName: 
     isGroup: 1
     parentIndex: -1
-    spriteID: 5b802a90cb30f544cb1a62b1cec3683e
+    spriteID: 1fdf686437ab9794ab467a83fce2818d
     layerID: 20
     mosaicPosition: {x: 0, y: 0}
     flatten: 0
@@ -2710,7 +2710,7 @@ ScriptedImporter:
     spriteName: 
     isGroup: 1
     parentIndex: 0
-    spriteID: 45720a760b4e6194c980aade27fc09b2
+    spriteID: 03da6a0c11c5f62498c4febe24c0f89f
     layerID: 19
     mosaicPosition: {x: 0, y: 0}
     flatten: 0
@@ -2740,7 +2740,7 @@ ScriptedImporter:
     spriteName: 
     isGroup: 1
     parentIndex: 0
-    spriteID: da8650f0e636f02458512c1b56e63c9a
+    spriteID: c5a3f64093966924f82a29434bccc0a6
     layerID: 15
     mosaicPosition: {x: 0, y: 0}
     flatten: 0
@@ -2770,7 +2770,7 @@ ScriptedImporter:
     spriteName: 
     isGroup: 1
     parentIndex: 0
-    spriteID: e80bbab31d40b634baf2ff2158996d69
+    spriteID: ad74b9594782d5a4db95b6b259cc0289
     layerID: 11
     mosaicPosition: {x: 0, y: 0}
     flatten: 0
@@ -2800,7 +2800,7 @@ ScriptedImporter:
     spriteName: 
     isGroup: 1
     parentIndex: 0
-    spriteID: 262d910a68a66e64285b082b780147a6
+    spriteID: 3e4bb6d7dd52dc745a8a3a00f9dc05db
     layerID: 7
     mosaicPosition: {x: 0, y: 0}
     flatten: 0
@@ -2842,7 +2842,7 @@ ScriptedImporter:
     spriteName: 
     isGroup: 1
     parentIndex: -1
-    spriteID: 5b802a90cb30f544cb1a62b1cec3683e
+    spriteID: 1fdf686437ab9794ab467a83fce2818d
     layerID: 20
     mosaicPosition: {x: 0, y: 0}
     flatten: 0
@@ -2852,7 +2852,7 @@ ScriptedImporter:
     spriteName: 
     isGroup: 1
     parentIndex: 0
-    spriteID: 45720a760b4e6194c980aade27fc09b2
+    spriteID: 03da6a0c11c5f62498c4febe24c0f89f
     layerID: 19
     mosaicPosition: {x: 0, y: 0}
     flatten: 0
@@ -2882,7 +2882,7 @@ ScriptedImporter:
     spriteName: 
     isGroup: 1
     parentIndex: 0
-    spriteID: da8650f0e636f02458512c1b56e63c9a
+    spriteID: c5a3f64093966924f82a29434bccc0a6
     layerID: 15
     mosaicPosition: {x: 0, y: 0}
     flatten: 0
@@ -2912,7 +2912,7 @@ ScriptedImporter:
     spriteName: 
     isGroup: 1
     parentIndex: 0
-    spriteID: e80bbab31d40b634baf2ff2158996d69
+    spriteID: ad74b9594782d5a4db95b6b259cc0289
     layerID: 11
     mosaicPosition: {x: 0, y: 0}
     flatten: 0
@@ -2942,7 +2942,7 @@ ScriptedImporter:
     spriteName: 
     isGroup: 1
     parentIndex: 0
-    spriteID: 262d910a68a66e64285b082b780147a6
+    spriteID: 3e4bb6d7dd52dc745a8a3a00f9dc05db
     layerID: 7
     mosaicPosition: {x: 0, y: 0}
     flatten: 0
