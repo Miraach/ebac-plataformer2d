@@ -20,6 +20,11 @@ public class Player : MonoBehaviour {
     public float animationDuration = .3f;
     public Ease ease = Ease.OutBack;
 
+    [Header("Animetion player")]
+    public string boolRun = "Run";
+    public Animator animator;
+    public float playerSwipeDuration = .1f;
+
     private float _currentSpeed;
 
     private void Update() {
@@ -33,22 +38,38 @@ public class Player : MonoBehaviour {
 
        if (Keyboard.current != null && Keyboard.current.leftCtrlKey.isPressed) {
            _currentSpeed = speedRun;
+           animator.speed = 2;
        } 
-       else {
+       else {    
            _currentSpeed = speed;
+           animator.speed = 1;
        } 
 
        if (Keyboard.current == null) return;
 
        if (Keyboard.current.leftArrowKey.isPressed) {
+
            myRigidbody.linearVelocity = new Vector2(-_currentSpeed, myRigidbody.linearVelocity.y);
+
+           if(myRigidbody.transform.localScale.x != -1) {
+              myRigidbody.transform.DOScaleX(-1, playerSwipeDuration);
+           }
+
+           animator.SetBool(boolRun, true);
        }
        else if (Keyboard.current.rightArrowKey.isPressed) {
+
            myRigidbody.linearVelocity = new Vector2(_currentSpeed, myRigidbody.linearVelocity.y);
+
+           if(myRigidbody.transform.localScale.x != 1) {
+              myRigidbody.transform.DOScaleX(1, playerSwipeDuration);        
+           }
+
+           animator.SetBool(boolRun, true);
        }
        else {
-           myRigidbody.linearVelocity = new Vector2(0, myRigidbody.linearVelocity.y);
-       } 
+            animator.SetBool(boolRun, false);
+       }
 
        if(myRigidbody.linearVelocity.x > 0) {
            myRigidbody.linearVelocity -= friction; 
