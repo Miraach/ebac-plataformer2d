@@ -39,4 +39,8 @@ public class GunBase : MonoBehaviour {
         projectile.transform.position = positionToShoot.position;
         projectile.side = playerSideReference.transform.localScale.x;
     }
+
+    private void Awake() {
+        playerSideReference = GetComponentInParent<Player>().gameObject.transform;
+    }
 }

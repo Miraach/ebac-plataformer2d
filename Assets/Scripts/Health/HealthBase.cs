@@ -13,7 +13,7 @@ public class HealthBase : MonoBehaviour {
     private int _currentLife;
     private bool _isDead = false;
 
-    [SerializeField] private FlashColor _flashColor;
+    private FlashColor _flashColor;
 
 
 
@@ -22,7 +22,7 @@ public class HealthBase : MonoBehaviour {
        Init();
 
        if (_flashColor == null) {
-            _flashColor = GetComponent<FlashColor>();
+            _flashColor = GetComponentInChildren<FlashColor>();
         }
     }
 
