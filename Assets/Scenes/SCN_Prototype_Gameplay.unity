@@ -906,6 +906,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ItemManager
   coins: 0
+  uiTextCoins: {fileID: 189551331}
 --- !u!4 &201196097
 Transform:
   m_ObjectHideFlags: 0
